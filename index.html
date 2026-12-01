@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuchana Vikas — Backend Software Engineer</title>
+<meta name="description" content="Kuchana Vikas — Backend Software Engineer in Hyderabad, India. 3+ years designing scalable microservices and distributed systems with Java, Spring Boot, PostgreSQL, and Apache Kafka for large-scale banking platforms.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060b18'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%235fe6ff' stroke-width='2.5' opacity='.85'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23aee4ff'/%3E%3Ccircle cx='47' cy='19' r='3.4' fill='%235fe6ff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- ── HYPERSPACE JUMP PRELOADER (Concept A) ──────────────────────────────
+     Robust: #boot hides itself via pure CSS (bootExit, fill-mode forwards)
+     even if this canvas JS never runs. JS only paints warp streaks + removes
+     the node early. Reduced-motion hides it instantly (see style.css). ── -->
+<div id="boot" aria-hidden="true">
+  <canvas id="bootWarp"></canvas>
+  <div class="boot-core">
+    <span class="boot-mark">K<i>·</i>V</span>
+    <span class="boot-line">INITIALIZING&nbsp;HYPERSPACE&nbsp;JUMP<em class="boot-dots"></em></span>
+  </div>
+</div>
+
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="nebula" aria-hidden="true"></div>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ── LEFT NAV RAIL (desktop) ── -->
+<nav class="rail" aria-label="Section index">
+  <a class="rail-mark" href="#top" aria-label="Back to top">K.V</a>
+  <ul>
+    <li><a href="#about"><b>01</b><i>About</i></a></li>
+    <li><a href="#numbers"><b>02</b><i>Impact</i></a></li>
+    <li><a href="#trajectory"><b>03</b><i>Experience</i></a></li>
+    <li><a href="#work"><b>04</b><i>Projects</i></a></li>
+    <li><a href="#stack"><b>05</b><i>Skills</i></a></li>
+    <li><a href="#credentials"><b>06</b><i>Education</i></a></li>
+    <li><a href="#contact"><b>07</b><i>Contact</i></a></li>
+  </ul>
+  <span class="rail-foot" aria-hidden="true">HYD<br>IND</span>
+</nav>
+
+<div class="page" id="top">
+
+  <!-- ── MASTHEAD / HUD STRIP ── -->
+  <header class="masthead">
+    <p class="mast-item mast-callsign"><span class="tick" aria-hidden="true"></span>KUCHANA&nbsp;VIKAS — PORTFOLIO</p>
+    <p class="mast-item hide-sm">HYDERABAD, INDIA</p>
+    <p class="mast-item hide-sm">LOCAL TIME <span id="clock">--:--:--</span> IST</p>
+    <p class="mast-item mast-status"><span class="dot" aria-hidden="true"></span>IMMEDIATE JOINER | OPEN TO WORK</p>
+  </header>
+
+  <!-- ── MOBILE SECTION NAV (visible ≤760px where the rail hides) ── -->
+  <nav class="mobile-nav" aria-label="Sections">
+    <div class="mobile-nav-track">
+      <a href="#about">01·ABOUT</a>
+      <a href="#numbers">02·IMPACT</a>
+      <a href="#trajectory">03·EXPERIENCE</a>
+      <a href="#work">04·PROJECTS</a>
+      <a href="#stack">05·SKILLS</a>
+      <a href="#credentials">06·EDUCATION</a>
+      <a href="#contact">07·CONTACT</a>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- ── HERO ── -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <h1 class="giant">
+          <span class="line">KUCHANA</span>
+          <span class="line accent">VIKAS<em class="cursor" aria-hidden="true">_</em></span>
+        </h1>
+        <p class="hero-role"><b>Backend Software Engineer</b> — I build scalable microservices
+          and distributed banking systems handling <b>1M+ monthly transactions</b> on SBI YONO 2.0 at TCS.</p>
+        <p class="hero-coords">BASED IN HYDERABAD, INDIA · 3+ YEARS · OPEN TO OPPORTUNITIES</p>
+      </div>
+      <aside class="hero-right hud">
+        <svg class="radar" viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="100" class="rr"/>
+          <circle cx="110" cy="110" r="66" class="rr"/>
+          <circle cx="110" cy="110" r="33" class="rr"/>
+          <line x1="110" y1="6" x2="110" y2="214" class="rr"/>
+          <line x1="6" y1="110" x2="214" y2="110" class="rr"/>
+          <g class="sweep">
+            <path d="M110 110 L110 10 A100 100 0 0 1 178 37 Z" class="wedge"/>
+            <line x1="110" y1="110" x2="110" y2="10" class="beam"/>
+          </g>
+          <circle cx="152" cy="64" r="3.5" class="blip"/>
+          <circle cx="80" cy="150" r="2.5" class="blip b2"/>
+        </svg>
+        <p class="panel-tag" aria-hidden="true">AT A GLANCE</p>
+        <div class="fact"><span>ROLE</span><p>Backend Software Engineer — Java &amp; Spring Boot at TCS (SBI YONO 2.0)</p></div>
+        <div class="fact"><span>SCALE</span><p>1M+ monthly transactions · &lt;300ms response times · 92% test coverage</p></div>
+        <div class="fact"><span>FOCUS</span><p>Microservices · Event-Driven Architecture · Apache Kafka · PostgreSQL</p></div>
+        <div class="fact fact-links"><span>FIND ME ON</span>
+          <p><a href="mailto:kuchanavikas@gmail.com">EMAIL ↗</a> <a href="https://github.com/vikaskuchana" target="_blank" rel="noopener">GITHUB ↗</a> <a href="https://www.linkedin.com/in/vikas-kuchana/" target="_blank" rel="noopener">LINKEDIN ↗</a> <a href="https://leetcode.com/u/Vikas_Kuchana/" target="_blank" rel="noopener">LEETCODE ↗</a></p>
+        </div>
+      </aside>
+    </div>
+    <p class="hero-deck">Designing resilient, production-ready APIs and distributed systems —
+      Java &amp; Spring Boot at the core, <mark>Apache Kafka, PostgreSQL, and Redis</mark> powering scale underneath.</p>
+    <a class="scroll-cue" href="#about">SCROLL <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <!-- ── TICKER 1 ── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>JAVA ◆ SPRING BOOT ◆ APACHE KAFKA ◆ POSTGRESQL ◆ MICROSERVICES ◆ REDIS ◆ DOCKER ◆ KUBERNETES ◆ AWS ◆ SPRING SECURITY ◆ HIBERNATE / JPA ◆ SYSTEM DESIGN ◆&nbsp;</span>
+      <span>JAVA ◆ SPRING BOOT ◆ APACHE KAFKA ◆ POSTGRESQL ◆ MICROSERVICES ◆ REDIS ◆ DOCKER ◆ KUBERNETES ◆ AWS ◆ SPRING SECURITY ◆ HIBERNATE / JPA ◆ SYSTEM DESIGN ◆&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ── 01 BRIEF ── -->
+  <section class="sec reveal" id="about">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">01</span>
+      <h2 class="sec-title">ABOUT ME</h2>
+      <span class="sec-meta">01 — WHO I AM</span>
+    </div>
+    <div class="sec-body about-grid">
+      <p class="about-lede">Backend Software Engineer with <b>3+ years</b> designing scalable
+        microservices and distributed systems for large-scale banking platforms.</p>
+      <div class="about-copy">
+        <p>Specialized in <b>Java, Spring Boot, PostgreSQL, and Apache Kafka</b>, delivering
+          production-ready RESTful APIs and normalized database architectures with 92% unit test
+          coverage. Focused on building reliable, low-latency, high-impact software products.</p>
+        <p class="mono-note">→ 330+ problems solved on <a href="https://leetcode.com/u/Vikas_Kuchana/" target="_blank" rel="noopener">LeetCode&nbsp;(Vikas_Kuchana)</a> —
+          backed by strong fundamentals in DSA and system design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 02 TELEMETRY ── -->
+  <section class="sec reveal" id="numbers">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">02</span>
+      <h2 class="sec-title">IMPACT IN NUMBERS</h2>
+      <span class="sec-meta">02 — PROVEN RESULTS</span>
+    </div>
+    <div class="sec-body">
+      <ul class="stats" role="list">
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="1" data-post="M">1M</span><i>+</i></strong><span>monthly transactions — SBI YONO 2.0</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="35">35</span><i>%</i></strong><span>increase in system throughput</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="300" data-pre="&lt;">&lt;300</span><i>ms</i></strong><span>production API response times</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="40">40</span><i>%</i></strong><span>fewer 3rd-party API dependencies via Kafka</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="30">30</span><i>%</i></strong><span>faster database retrieval times</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="92">92</span><i>%</i></strong><span>unit test coverage in production</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="330">330</span><i>+</i></strong><span>DSA problems solved on LeetCode</span></li>
+        <li class="stat hud reveal"><strong><span class="cnt" data-val="3">3</span><i>+</i></strong><span>years of backend engineering</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── 03 TRAJECTORY ── -->
+  <section class="sec reveal" id="trajectory">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">03</span>
+      <h2 class="sec-title">EXPERIENCE</h2>
+      <span class="sec-meta">03 — 2023 → PRESENT</span>
+    </div>
+    <div class="sec-body xp-table">
+
+      <article class="xp reveal">
+        <div class="xp-meta">
+          <span class="xp-idx">E.01</span>
+          <span class="xp-time"><time datetime="2023">2023</time> — CURRENT</span>
+          <span class="xp-loc">HYDERABAD</span>
+          <span class="tag tag-now">CURRENT</span>
+        </div>
+        <div class="xp-main">
+          <h3>Software Engineer — Backend Developer</h3>
+          <p class="xp-org">Tata Consultancy Services (TCS) · Project SBI YONO 2.0</p>
+          <ul class="xp-bullets">
+            <li>Developed secure and scalable microservices and RESTful APIs for SBI's next-generation banking platform, improving customer onboarding workflows and increasing system throughput by 35% with response times under 300ms.</li>
+            <li>Improved application performance by 15% through multithreading and asynchronous processing, and reduced third-party API dependencies by 40% using Apache Kafka.</li>
+            <li>Optimized database performance via SQL indexing, query tuning, and Hibernate/JPA, reducing data retrieval time by 30% and ensuring consistency across 1M+ monthly transactions.</li>
+            <li>Implemented batch processing, push notification services, and auditing mechanisms, improving system reliability and traceability with 92% unit test coverage.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="xp reveal">
+        <div class="xp-meta">
+          <span class="xp-idx">E.02</span>
+          <span class="xp-time"><time datetime="2023-04">APR 2023</time> — <time datetime="2023-06">JUN 2023</time></span>
+          <span class="xp-loc">HYDERABAD</span>
+        </div>
+        <div class="xp-main">
+          <h3>Software Associate Intern</h3>
+          <p class="xp-org">Tata Consultancy Services (TCS)</p>
+          <ul class="xp-bullets">
+            <li>Optimized PostgreSQL queries and indexing strategies, measurably improving read/write performance for high-throughput service calls.</li>
+            <li>Ensured 90% unit test coverage for the microservice, strengthening release confidence and code quality.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 04 PAYLOADS ── -->
+  <section class="sec reveal" id="work">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">04</span>
+      <h2 class="sec-title">FEATURED PROJECTS</h2>
+      <span class="sec-meta">04 — SELECTED WORK</span>
+    </div>
+    <div class="sec-body projects">
+
+      <article class="proj hud reveal">
+        <header><span class="proj-idx">P.01</span><span class="proj-tags">SPRING BOOT · KAFKA · WEBSOCKET · POSTGRESQL · REDIS · MONGODB</span></header>
+        <h3>Real-time Messaging Application</h3>
+        <p>Scalable real-time messaging system built with Spring Boot, WebSocket, and Apache Kafka
+          with JWT authentication, supporting group chats and guaranteed message delivery.
+          Engineered as a microservices architecture featuring asynchronous Kafka consumers,
+          PostgreSQL persistence, Redis caching, and comprehensive audit logging via MongoDB.</p>
+        <p class="proj-kpi">→ <a href="https://github.com/vikaskuchana" target="_blank" rel="noopener">VIEW ON GITHUB ↗</a> · EVENT-DRIVEN MICROSERVICES</p>
+      </article>
+
+      <article class="proj hud reveal">
+        <header><span class="proj-idx">P.02</span><span class="proj-tags">SPRING BOOT · GEMINI LLM API · RESTFUL BACKEND</span></header>
+        <h3>Auto Email Reply System using Gemini API</h3>
+        <p>RESTful backend developed with Spring Boot integrating the Gemini LLM API to generate
+          context-aware, tone-specific email replies. Built with optimized prompt handling and
+          structured response formatting for reliable, consistent AI communication.</p>
+        <p class="proj-kpi">→ <a href="https://github.com/vikaskuchana" target="_blank" rel="noopener">VIEW ON GITHUB ↗</a> · CONTEXT-AWARE AI REPLIES</p>
+      </article>
+
+      <article class="proj proj-wide hud reveal">
+        <header><span class="proj-idx">P.03</span><span class="proj-tags">ENTERPRISE BANKING · JAVA · SPRING BOOT · KAFKA · POSTGRESQL · HIBERNATE / JPA</span></header>
+        <h3>SBI YONO 2.0 — Next-Generation Banking Microservices</h3>
+        <p>Production microservices and RESTful APIs powering customer onboarding, batch processing,
+          push notifications, and audit trails for SBI's flagship digital banking platform.
+          Decoupled external service calls with Apache Kafka and tuned SQL/JPA queries to sustain
+          high consistency at scale.</p>
+        <p class="proj-kpi">→ 1M+ MONTHLY TRANSACTIONS · 35% HIGHER THROUGHPUT · &lt;300MS LATENCY · 92% TEST COVERAGE</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 05 SYSTEMS ── -->
+  <section class="sec reveal" id="stack">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">05</span>
+      <h2 class="sec-title">SKILLS &amp; TOOLS</h2>
+      <span class="sec-meta">05 — WHAT I WORK WITH</span>
+    </div>
+    <div class="sec-body">
+      <dl class="stack-list">
+        <div class="stack-row reveal">
+          <dt>S.01 / LANGUAGES &amp; FRAMEWORKS</dt>
+          <dd><span>Java</span><span>SQL</span><span>Python</span><span>C</span><span>JavaScript</span><span>Spring Boot</span><span>Spring Security</span><span>Hibernate / JPA</span></dd>
+        </div>
+        <div class="stack-row reveal">
+          <dt>S.02 / DATABASES &amp; CACHING</dt>
+          <dd><span>PostgreSQL</span><span>MySQL</span><span>Redis</span><span>MongoDB</span></dd>
+        </div>
+        <div class="stack-row reveal">
+          <dt>S.03 / CLOUD, DEVOPS &amp; MESSAGING</dt>
+          <dd><span>Apache Kafka</span><span>Event-Driven Architecture</span><span>AWS</span><span>Docker</span><span>Kubernetes</span><span>Linux</span></dd>
+        </div>
+        <div class="stack-row reveal">
+          <dt>S.04 / SECURITY &amp; TOOLS</dt>
+          <dd><span>OAuth 2.0</span><span>JWT</span><span>Git / GitHub</span><span>Postman</span><span>Swagger</span><span>SonarQube</span><span>JIRA</span><span>GitHub Copilot</span><span>Cursor</span><span>XML / JSON</span></dd>
+        </div>
+        <div class="stack-row reveal">
+          <dt>S.05 / DESIGN &amp; CORE CS</dt>
+          <dd><span>System Design</span><span>Data Structures &amp; Algorithms</span><span>SOLID Principles</span><span>Design Patterns</span><span>AOP</span><span>OOPS</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ── 06 RECORDS ── -->
+  <section class="sec reveal" id="credentials">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">06</span>
+      <h2 class="sec-title">EDUCATION &amp; CERTIFICATIONS</h2>
+      <span class="sec-meta">06 — THE PAPER TRAIL</span>
+    </div>
+    <div class="sec-body cred-grid">
+      <div class="edu hud reveal">
+        <p class="cred-label">EDUCATION</p>
+        <h3>B.Tech — Computer Science &amp; Engineering</h3>
+        <p class="edu-school">Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad, Telangana</p>
+        <p class="edu-years">2019 — 2023 · CGPA: 8.68 / 10</p>
+      </div>
+      <div class="certs hud reveal">
+        <p class="cred-label">CERTIFICATIONS</p>
+        <ul role="list">
+          <li><span>Claude Certified Developer — Professional</span><em>ANTHROPIC</em></li>
+          <li><span>Spring Boot 3, Spring 6 &amp; Hibernate for Beginners</span><em>UDEMY</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TICKER 2 ── -->
+  <div class="marquee marquee-alt" aria-hidden="true">
+    <div class="marquee-track rev">
+      <span>JAVA &amp; SPRING BOOT ◆ 1M+ MONTHLY TRANSACTIONS ◆ &lt;300MS LATENCY ◆ APACHE KAFKA ◆ 92% TEST COVERAGE ◆ HYDERABAD → THE WORLD ◆ BUILT FOR SCALE &amp; RELIABILITY ◆&nbsp;</span>
+      <span>JAVA &amp; SPRING BOOT ◆ 1M+ MONTHLY TRANSACTIONS ◆ &lt;300MS LATENCY ◆ APACHE KAFKA ◆ 92% TEST COVERAGE ◆ HYDERABAD → THE WORLD ◆ BUILT FOR SCALE &amp; RELIABILITY ◆&nbsp;</span>
+    </div>
+  </div>
+
+  </main>
+
+  <!-- ── 07 COMMS ── -->
+  <footer class="sec contact reveal" id="contact">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">07</span>
+      <h2 class="sec-title">CONTACT</h2>
+      <span class="sec-meta">07 — GET IN TOUCH</span>
+    </div>
+    <div class="sec-body">
+      <p class="contact-kicker">GOT A BACKEND CHALLENGE WORTH SOLVING?</p>
+      <a class="contact-giant" href="mailto:kuchanavikas@gmail.com">
+        <span>LET'S</span><span class="accent">TALK ↗</span>
+      </a>
+      <ul class="contact-links" role="list">
+        <li><a href="mailto:kuchanavikas@gmail.com"><b>EMAIL</b><span>kuchanavikas@gmail.com</span></a></li>
+        <li><a href="tel:+918142887704"><b>PHONE</b><span>+91 81428 87704</span></a></li>
+        <li><a href="https://www.linkedin.com/in/vikas-kuchana/" target="_blank" rel="noopener"><b>LINKEDIN</b><span>Vikas Kuchana</span></a></li>
+        <li><a href="https://github.com/vikaskuchana" target="_blank" rel="noopener"><b>GITHUB</b><span>@vikaskuchana</span></a></li>
+        <li><a href="https://leetcode.com/u/Vikas_Kuchana/" target="_blank" rel="noopener"><b>LEETCODE</b><span>u/Vikas_Kuchana · 330+ solved</span></a></li>
+        <li><a href="https://github.com/vikaskuchana?tab=repositories" target="_blank" rel="noopener"><b>REPOSITORIES</b><span>github.com/vikaskuchana</span></a></li>
+      </ul>
+      <div class="colophon">
+        <p>© <span id="year">2026</span> KUCHANA VIKAS — HYDERABAD, INDIA</p>
+        <p class="hide-sm">SET IN SORA / INTER / IBM PLEX MONO</p>
+        <p>DESIGNED &amp; BUILT WITH VANILLA HTML, CSS &amp; JS — NO BUILD STEP</p>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ── Hyperspace warp animation (enhancement only; CSS handles the hide) ── -->
+<script>
+(function () {
+  "use strict";
+  var boot = document.getElementById("boot");
+  if (!boot) return;
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (reduced.matches) { boot.parentNode && boot.parentNode.removeChild(boot); return; }
+
+  var cv = document.getElementById("bootWarp");
+  if (!cv || !cv.getContext) return;
+  var ctx = cv.getContext("2d");
+  var DPR = Math.min(window.devicePixelRatio || 1, 2);
+  var W = 0, H = 0, cx = 0, cy = 0;
+  var N = 260, streaks = new Array(N);
+  var rafId = 0, t0 = 0, done = false;
+  var LIFE = 1600;
+  var CYAN = "#5fe6ff", ICE = "#d7e6ff";
+
+  function size() {
+    W = cv.width = Math.floor(window.innerWidth * DPR);
+    H = cv.height = Math.floor(window.innerHeight * DPR);
+    cv.style.width = window.innerWidth + "px";
+    cv.style.height = window.innerHeight + "px";
+    cx = W / 2; cy = H / 2;
+  }
+  function spawn(i) {
+    var s = streaks[i] || (streaks[i] = { ca: 0, sa: 0, d: 0, sp: 1, w: 1, cy: false });
+    var a = Math.random() * 6.2832;
+    s.ca = Math.cos(a); s.sa = Math.sin(a);
+    s.d = Math.random() * 40 * DPR;
+    s.sp = 0.6 + Math.random() * 1.4;
+    s.w = (Math.random() < 0.11 ? 1.6 : 1.0) * DPR;
+    s.cy = Math.random() < 0.14;
+    return s;
+  }
+  size();
+  for (var i = 0; i < N; i++) spawn(i);
+
+  function frame(ts) {
+    if (!t0) t0 = ts;
+    var el = ts - t0;
+    var accel, tail;
+    if (el < LIFE) {
+      var p = el / LIFE;
+      accel = 0.6 + p * p * 7.5 * DPR;
+      tail = 6 + p * p * 90 * DPR;
+    } else {
+      var q = Math.min(1, (el - LIFE) / 250);
+      accel = (8.1 * DPR) * (1 - q);
+      tail = (96 * DPR) * (1 - q);
+    }
+    ctx.clearRect(0, 0, W, H);
+    ctx.lineCap = "round";
+    var max = Math.sqrt(cx * cx + cy * cy);
+    var invHalf = 1 / (max * 0.5);
+    for (var j = 0; j < N; j++) {
+      var s = streaks[j];
+      var pd = s.d;
+      s.d += accel * s.sp;
+      var x1 = cx + s.ca * pd, y1 = cy + s.sa * pd;
+      var len = Math.min(s.d, pd + tail * s.sp);
+      var x2 = cx + s.ca * len, y2 = cy + s.sa * len;
+      ctx.globalAlpha = Math.min(1, s.d * invHalf) * 0.9;
+      ctx.strokeStyle = s.cy ? CYAN : ICE;
+      ctx.lineWidth = s.w;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.stroke();
+      if (s.d > max) spawn(j);
+    }
+    ctx.globalAlpha = 1;
+    if (el < LIFE + 250 && !done) {
+      rafId = window.requestAnimationFrame(frame);
+    } else {
+      stop();
+    }
+  }
+  function stop() {
+    if (done) return;
+    done = true;
+    if (rafId) window.cancelAnimationFrame(rafId);
+    window.removeEventListener("resize", size);
+  }
+
+  window.addEventListener("resize", size);
+  rafId = window.requestAnimationFrame(frame);
+
+  function teardown() {
+    stop();
+    if (boot && boot.parentNode) boot.parentNode.removeChild(boot);
+  }
+  boot.addEventListener("animationend", function (e) {
+    if (e.animationName === "bootExit") teardown();
+  });
+  window.setTimeout(teardown, 2200);
+})();
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  /* ── Starfield: 3 parallax depths, zero per-frame allocations ── */
+  var canvas = document.getElementById("stars");
+  if (canvas && canvas.getContext) {
+    var ctx = canvas.getContext("2d");
+    var DPR = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0;
+    var stars = [];
+    var running = false;
+    var rafId = 0;
+
+    function build() {
+      W = canvas.width = Math.floor(window.innerWidth * DPR);
+      H = canvas.height = Math.floor(window.innerHeight * DPR);
+      canvas.style.width = window.innerWidth + "px";
+      canvas.style.height = window.innerHeight + "px";
+      var n = Math.min(240, Math.floor((window.innerWidth * window.innerHeight) / 7000));
+      stars.length = 0;
+      for (var i = 0; i < n; i++) {
+        var depth = i % 3;
+        stars.push({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: (depth === 0 ? 0.7 : depth === 1 ? 1.1 : 1.7) * DPR,
+          v: (depth === 0 ? 0.02 : depth === 1 ? 0.05 : 0.1) * DPR,
+          a: depth === 0 ? 0.35 : depth === 1 ? 0.55 : 0.8,
+          ph: Math.random() * 6.283,
+          ts: 0.4 + Math.random() * 1.1,
+          c: i % 9 === 0 ? "#7fe9ff" : "#d7e6ff"
+        });
+      }
+    }
+
+    function paint(t, move) {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < stars.length; i++) {
+        var s = stars[i];
+        if (move) {
+          s.y += s.v;
+          s.x -= s.v * 0.25;
+          if (s.y > H) { s.y = -2; s.x = Math.random() * W; }
+          if (s.x < -2) { s.x = W + 2; }
+        }
+        ctx.globalAlpha = s.a * (0.7 + 0.3 * Math.sin(s.ph + t * 0.001 * s.ts));
+        ctx.fillStyle = s.c;
+        ctx.fillRect(s.x, s.y, s.r, s.r);
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function frame(t) {
+      if (!running) return;
+      paint(t, true);
+      rafId = window.requestAnimationFrame(frame);
+    }
+
+    function start() {
+      if (reduced.matches) { running = false; paint(1200, false); return; }
+      if (!running) { running = true; rafId = window.requestAnimationFrame(frame); }
+    }
+    function stop() {
+      running = false;
+      if (rafId) window.cancelAnimationFrame(rafId);
+    }
+
+    build();
+    start();
+
+    var rsTimer;
+    window.addEventListener("resize", function () {
+      clearTimeout(rsTimer);
+      rsTimer = setTimeout(function () { build(); if (reduced.matches) paint(1200, false); }, 150);
+    });
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) stop(); else start();
+    });
+    if (reduced.addEventListener) {
+      reduced.addEventListener("change", function () { stop(); start(); });
+    }
+  }
+
+  /* ── Scroll progress bar ── */
+  var bar = document.getElementById("progressBar");
+  function onScroll() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ── Staggered scroll reveals ── */
+  var revealed = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduced.matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          var el = e.target;
+          el.classList.add("in");
+          io.unobserve(el);
+          window.setTimeout(function () { el.classList.remove("reveal", "in"); }, 1500);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -8% 0px" });
+    revealed.forEach(function (el) { io.observe(el); });
+  } else {
+    revealed.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* ── Active nav state (rail + mobile) ── */
+  var links = document.querySelectorAll(".rail ul a, .mobile-nav a");
+  var map = {};
+  links.forEach(function (a) {
+    var id = a.getAttribute("href").slice(1);
+    (map[id] = map[id] || []).push(a);
+  });
+  var secs = document.querySelectorAll("section[id], footer[id]");
+  if ("IntersectionObserver" in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var arr = map[e.target.id];
+        if (arr) arr.forEach(function (a) { a.classList.toggle("live", e.isIntersecting); });
+      });
+    }, { rootMargin: "-40% 0px -50% 0px" });
+    secs.forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ── Local clock (IST, UTC+5:30) ── */
+  var clock = document.getElementById("clock");
+  if (clock) {
+    var tick = function () {
+      var d = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
+      var p = function (n) { return n < 10 ? "0" + n : "" + n; };
+      clock.textContent = p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  /* ── Count-up stats (default HTML already holds final values) ── */
+  var counters = document.querySelectorAll(".cnt");
+  if ("IntersectionObserver" in window && !reduced.matches && counters.length) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        cio.unobserve(en.target);
+        var el = en.target;
+        var val = parseFloat(el.getAttribute("data-val"));
+        var dec = parseInt(el.getAttribute("data-dec") || "0", 10);
+        var pre = el.getAttribute("data-pre") || "";
+        var post = el.getAttribute("data-post") || "";
+        var t0 = null, DUR = 1100;
+        function step(ts) {
+          if (t0 === null) t0 = ts;
+          var p = Math.min(1, (ts - t0) / DUR);
+          p = 1 - Math.pow(1 - p, 3);
+          el.textContent = pre + (val * p).toFixed(dec) + post;
+          if (p < 1) {
+            window.requestAnimationFrame(step);
+          } else if (el.parentNode) {
+            el.parentNode.classList.add("done");
+          }
+        }
+        window.requestAnimationFrame(step);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(function (c) { cio.observe(c); });
+  }
+
+  /* ── Gentle 3D tilt on cards (fine pointers only) ── */
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches && !reduced.matches) {
+    document.querySelectorAll(".stat, .proj").forEach(function (card) {
+      card.addEventListener("mousemove", function (ev) {
+        var r = card.getBoundingClientRect();
+        var x = (ev.clientX - r.left) / r.width - 0.5;
+        var y = (ev.clientY - r.top) / r.height - 0.5;
+        card.style.transform =
+          "perspective(700px) rotateY(" + (x * 4).toFixed(2) + "deg) rotateX(" +
+          (-y * 4).toFixed(2) + "deg) translateY(-3px)";
+      });
+      card.addEventListener("mouseleave", function () { card.style.transform = ""; });
+    });
+  }
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  window.setTimeout(function () {
+    document.documentElement.classList.add("entered");
+  }, 3000);
+})();
+</script>
+</body>
+</html>
